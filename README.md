@@ -23,7 +23,4 @@ A feature-rich YouTube clone that allows users to upload, watch, and interact wi
 - **Media Storage**: Cloudinary 
 
 
----
-
-
 
